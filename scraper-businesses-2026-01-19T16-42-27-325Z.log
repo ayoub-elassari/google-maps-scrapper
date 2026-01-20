@@ -1,0 +1,902 @@
+[
+  {
+    "storeName": "Tech One Automotive",
+    "category": "4,8",
+    "address": "4,8",
+    "phone": "+1 512-690-4774",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Tech+One+Automotive/data=!4m7!3m6!1s0x8644cbbd8f6afabf:0x2e057f888cafbf00!8m2!3d30.3678818!4d-97.7273065!16s%2Fg%2F1vc_qrmr!19sChIJv_pqj73LRIYRAL-vjIh_BS4?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://techoneauto.com/?utm_campaign=gmb"
+  },
+  {
+    "storeName": "Auto Tek",
+    "category": "4,9",
+    "address": "4,9",
+    "phone": "+1 512-200-8690",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Auto+Tek/data=!4m7!3m6!1s0x8644b4b58fd2beed:0x77e31d4ed38fa29e!8m2!3d30.2266028!4d-97.7814457!16s%2Fg%2F1tfx58jn!19sChIJ7b7Sj7W0RIYRnqKP004d43c?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.autotekinc.net/"
+  },
+  {
+    "storeName": "Juke Auto",
+    "category": "4,7",
+    "address": "4,7",
+    "phone": "+1 512-385-5853",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Juke+Auto/data=!4m7!3m6!1s0x8644b6803e867453:0x2913a931163db5cf!8m2!3d30.2589491!4d-97.694212!16s%2Fg%2F1tg_xg_g!19sChIJU3SGPoC2RIYRz7U9FjGpEyk?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.jukeauto.com/"
+  },
+  {
+    "storeName": "Buddha's Garage",
+    "category": "4,8",
+    "address": "4,8",
+    "phone": "+1 512-904-0130",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Buddha%27s+Garage/data=!4m7!3m6!1s0x8644ca175d8e0d13:0x9ce0d9e509f0481d!8m2!3d30.3769076!4d-97.7123379!16s%2Fg%2F1tfmcmkd!19sChIJEw2OXRfKRIYRHUjwCeXZ4Jw?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://buddhasgarageatx.com/"
+  },
+  {
+    "storeName": "Lopez Auto Repair",
+    "category": "4,6",
+    "address": "4,6",
+    "phone": "+1 512-840-0066",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Lopez+Auto+Repair/data=!4m7!3m6!1s0x865b4cc5d3f73edd:0xc2b4713c1076559b!8m2!3d30.1747237!4d-97.79861!16s%2Fg%2F11cjp60k3b!19sChIJ3T7308VMW4YRm1V2EDxxtMI?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.lopezautorepair.com/"
+  },
+  {
+    "storeName": "Lamb's Tire & Automotive",
+    "category": "4,6",
+    "address": "4,6",
+    "phone": "+1 512-729-3396",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Lamb%27s+Tire+%26+Automotive/data=!4m7!3m6!1s0x8644cbf747a2999f:0x1ee4b8e54fe8f5e2!8m2!3d30.3220248!4d-97.7284096!16s%2Fg%2F11l20qd3l6!19sChIJn5miR_fLRIYR4vXoT-W45B4?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.lambstire.com/locations/tx/austin/auto-repair-5405-n-lamar?utm_source=local_listing&utm_medium=organic&utm_campaign=store_4018"
+  },
+  {
+    "storeName": "Chuck the Mercedes Mechanic",
+    "category": "4,9",
+    "address": "4,9",
+    "phone": "+1 512-468-4002",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Chuck+the+Mercedes+Mechanic/data=!4m7!3m6!1s0x8644ca1bc184dd97:0x85763fd48dc242a5!8m2!3d30.2634911!4d-97.7076726!16s%2Fg%2F1s04j5j3m!19sChIJl92EwRvKRIYRpULCjdQ_doU?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://chuckthemechanic.com/"
+  },
+  {
+    "storeName": "All Points Auto Electric",
+    "category": "4,9",
+    "address": "4,9",
+    "phone": "+1 512-482-9800",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/All+Points+Auto+Electric/data=!4m7!3m6!1s0x8644b5ce79d81c53:0x6c8cad2f59f740a4!8m2!3d30.2608408!4d-97.7113428!16s%2Fg%2F1tdp5fg1!19sChIJUxzYec61RIYRpED3WS-tjGw?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.theautoelectric.com/"
+  },
+  {
+    "storeName": "Luxury Auto Works",
+    "category": "4,7",
+    "address": "4,7",
+    "phone": "+1 512-222-8867",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Luxury+Auto+Works/data=!4m7!3m6!1s0x8644cbd219390119:0x11fcc3d9d7e42bbf!8m2!3d30.352068!4d-97.708129!16s%2Fg%2F1tpc8c0l!19sChIJGQE5GdLLRIYRvyvk19nD_BE?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://luxuryautoworks.com/location-austin/?utm_source=google&utm_medium=organic&utm_campaign=gbp"
+  },
+  {
+    "storeName": "Austin DIY Shop",
+    "category": "4,9",
+    "address": "4,9",
+    "phone": "+1 512-358-6707",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Austin+DIY+Shop/data=!4m7!3m6!1s0x8644ce3dc7a4f2b7:0xc3cf55d8474b1fc9!8m2!3d30.3735066!4d-97.6919293!16s%2Fg%2F12ls_j_th!19sChIJt_Kkxz3ORIYRyR9LR9hVz8M?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.diyatx.com/"
+  },
+  {
+    "storeName": "Flamingo Automotive",
+    "category": "4,6",
+    "address": "4,6",
+    "phone": "+1 512-459-9917",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Flamingo+Automotive/data=!4m7!3m6!1s0x8644ca7f007e1c2d:0x4a293c852c09c9d8!8m2!3d30.301954!4d-97.739014!16s%2Fg%2F1th7n8vv!19sChIJLRx-AH_KRIYR2MkJLIU8KUo?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://flamingoautomotive.com/"
+  },
+  {
+    "storeName": "Lamb's Tire & Automotive",
+    "category": "4,7",
+    "address": "4,7",
+    "phone": "+1 512-856-9735",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Lamb%27s+Tire+%26+Automotive/data=!4m7!3m6!1s0x8644cd34aae4bf37:0x32e98d9512d39ea5!8m2!3d30.3997819!4d-97.7470271!16s%2Fg%2F1tyt5r9z!19sChIJN7_kqjTNRIYRpZ7TEpWN6TI?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.lambstire.com/locations/tx/austin/auto-repair-10740-research?utm_source=local_listing&utm_medium=organic&utm_campaign=store_4002"
+  },
+  {
+    "storeName": "Luu Auto Repair",
+    "category": "4,9",
+    "address": "4,9",
+    "phone": "+1 512-837-1417",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Luu+Auto+Repair/data=!4m7!3m6!1s0x8644cbd212329f89:0x2cd70cb958e279dd!8m2!3d30.3511742!4d-97.7080048!16s%2Fg%2F1twyzyll!19sChIJiZ8yEtLLRIYR3XniWLkM1yw?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Riethmeyer's Auto Repair",
+    "category": "4,9",
+    "address": "4,9",
+    "phone": "+1 512-836-6615",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Riethmeyer%27s+Auto+Repair/data=!4m7!3m6!1s0x8644cc17803a1399:0x58348f16be06e1d2!8m2!3d30.4127619!4d-97.7095713!16s%2Fg%2F1tf65w8k!19sChIJmRM6gBfMRIYR0uEGvhaPNFg?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.riethmeyerauto.com/"
+  },
+  {
+    "storeName": "Longhorn Automotive",
+    "category": "4,8",
+    "address": "4,8",
+    "phone": "+1 512-669-2833",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Longhorn+Automotive/data=!4m7!3m6!1s0x8644ca5437c6591f:0x3baa90b432604234!8m2!3d30.3405253!4d-97.7384313!16s%2Fg%2F11b88n2c7k!19sChIJH1nGN1TKRIYRNEJgMrSQqjs?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.longhornautomotive.com/"
+  },
+  {
+    "storeName": "Dave's Ultimate Automotive",
+    "category": "4,6",
+    "address": "4,6",
+    "phone": "+1 512-872-5547",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Dave%27s+Ultimate+Automotive/data=!4m7!3m6!1s0x8644ca6611e74105:0x9f87754e7fb698f2!8m2!3d30.3181679!4d-97.7315495!16s%2Fg%2F1tkbym2w!19sChIJBUHnEWbKRIYR8pi2f051h58?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://davesultimateautomotive.com/central-austin/"
+  },
+  {
+    "storeName": "Austin's Automotive Specialists",
+    "category": "4,8",
+    "address": "4,8",
+    "phone": "+1 512-440-8878",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Austin%27s+Automotive+Specialists/data=!4m7!3m6!1s0x865b4ca6dc1073f7:0xdbebe6ae1070fedd!8m2!3d30.200386!4d-97.8003864!16s%2Fg%2F1tgjlq8m!19sChIJ93MQ3KZMW4YR3f5wEK7m69s?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.greatwater360autocare.com/shops/austins-automotive-specialists-south-austin"
+  },
+  {
+    "storeName": "Brownie's Automotive",
+    "category": "4,9",
+    "address": "4,9",
+    "phone": "+1 512-442-3363",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Brownie%27s+Automotive/data=!4m7!3m6!1s0x8644b495d4f0926f:0x3c9bde1720b8bf7f!8m2!3d30.2235136!4d-97.7609363!16s%2Fg%2F1tr8lzhf!19sChIJb5Lw1JW0RIYRf7-4IBfemzw?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://browniesautomotive.wixsite.com/my-site"
+  },
+  {
+    "storeName": "Luu Auto Repair & Body Shop",
+    "category": "4,9",
+    "address": "4,9",
+    "phone": "+1 512-837-3714",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Luu+Auto+Repair+%26+Body+Shop/data=!4m7!3m6!1s0x8644c95a60c2df0d:0xab076dd683d7c4e2!8m2!3d30.3804966!4d-97.6902368!16s%2Fg%2F1tq6dwrz!19sChIJDd_CYFrJRIYR4sTXg9ZtB6s?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "SoCo Muffler, Radiator & Auto Repair",
+    "category": "4,8",
+    "address": "4,8",
+    "phone": "+1 512-462-0585",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/SoCo+Muffler,+Radiator+%26+Auto+Repair/data=!4m7!3m6!1s0x8644b4957161764b:0x8a7eaea38174dc32!8m2!3d30.2265163!4d-97.7626182!16s%2Fg%2F1262t55qd!19sChIJS3ZhcZW0RIYRMtx0gaOufoo?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://socomufflerandradiator.com/"
+  },
+  {
+    "storeName": "M E Gene Johnson Garage",
+    "category": "4,7(347)",
+    "address": "4,7(347)",
+    "phone": "+1 512-453-7376",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/M+E+Gene+Johnson+Garage/data=!4m7!3m6!1s0x8644ca0c3db71d49:0xa37d3b301afbeccf!8m2!3d30.307758!4d-97.715357!16s%2Fg%2F1td4vnwy!19sChIJSR23PQzKRIYRz-z7GjA7faM?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.megjgarage.com/"
+  },
+  {
+    "storeName": "Eurofed Automotive",
+    "category": "4,8(309)",
+    "address": "4,8(309)",
+    "phone": "+1 737-260-7544",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Eurofed+Automotive/data=!4m7!3m6!1s0x8644b378f460e975:0xb0141c79a02481f5!8m2!3d30.194542!4d-97.778848!16s%2Fg%2F11fmt_9csk!19sChIJdelg9HizRIYR9YEkoHkcFLA?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://eurofedtexas.com/"
+  },
+  {
+    "storeName": "766 Auto Inc",
+    "category": "4,3(248)",
+    "address": "4,3(248)",
+    "phone": "+1 512-766-2886",
+    "stars": 4.3,
+    "googleUrl": "https://www.google.com/maps/place/766+Auto+Inc/data=!4m7!3m6!1s0x8644b4332aeb29d1:0xa18274d71f470f0a!8m2!3d30.2545641!4d-97.7118394!16s%2Fg%2F1tksj5ln!19sChIJ0SnrKjO0RIYRCg9HH9d0gqE?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.766auto.com/"
+  },
+  {
+    "storeName": "Dave's Ultimate Automotive",
+    "category": "4,7(710)",
+    "address": "4,7(710)",
+    "phone": "+1 512-881-7210",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Dave%27s+Ultimate+Automotive/data=!4m7!3m6!1s0x8644b4b97717aa95:0x1560fa18dff13ed8!8m2!3d30.2383816!4d-97.7617441!16s%2Fg%2F1v9t_8y_!19sChIJlaoXd7m0RIYR2D7x3xj6YBU?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://davesultimateautomotive.com/south-austin/"
+  },
+  {
+    "storeName": "Lugnuts Automotive",
+    "category": "4,8(131)",
+    "address": "4,8(131)",
+    "phone": "+1 512-445-6887",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Lugnuts+Automotive/data=!4m7!3m6!1s0x865b4b5c340deb01:0x74336cc678f4e51c!8m2!3d30.2104069!4d-97.8039918!16s%2Fg%2F1tdks6lv!19sChIJAesNNFxLW4YRHOX0eMZsM3Q?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.lugnutsautomotive.com/"
+  },
+  {
+    "storeName": "Century Automotive",
+    "category": "4,9(176)",
+    "address": "4,9(176)",
+    "phone": "+1 512-467-1255",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Century+Automotive/data=!4m7!3m6!1s0x8644ca5e54e0c005:0xb40598909d0e8d89!8m2!3d30.3246763!4d-97.7389694!16s%2Fg%2F1tqyfx3_!19sChIJBcDgVF7KRIYRiY0OnZCYBbQ?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Austin's Automotive Specialists",
+    "category": "4,7(737)",
+    "address": "4,7(737)",
+    "phone": "+1 512-331-5166",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Austin%27s+Automotive+Specialists/data=!4m7!3m6!1s0x865b32a679293b4d:0xbb11927510faef63!8m2!3d30.4371393!4d-97.7769725!16s%2Fg%2F11gz9mfks!19sChIJTTspeaYyW4YRY-_6EHWSEbs?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.greatwater360autocare.com/shops/austins-automotive-specialists-north-austin-12990"
+  },
+  {
+    "storeName": "Koenig Lane Inspections",
+    "category": "4,9(188)",
+    "address": "4,9(188)",
+    "phone": "+1 512-459-5869",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Koenig+Lane+Inspections/data=!4m7!3m6!1s0x8644cb2ca4dfc4af:0x1f089a7d0287c25c!8m2!3d30.3227442!4d-97.7223!16s%2Fg%2F11tdsdtz1v!19sChIJr8TfpCzLRIYRXMKHAn2aCB8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Capital City Automotive",
+    "category": "4,8(204)",
+    "address": "4,8(204)",
+    "phone": "+1 512-447-2886",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Capital+City+Automotive/data=!4m7!3m6!1s0x8644b4fb684a1411:0x9cf77f662b4b3c51!8m2!3d30.2456967!4d-97.7514654!16s%2Fg%2F1tgd6y2l!19sChIJERRKaPu0RIYRUTxLK2Z_95w?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.capitalcityautoaustin.com/"
+  },
+  {
+    "storeName": "Auto Techs",
+    "category": "4,6(282)",
+    "address": "4,6(282)",
+    "phone": "+1 512-343-7711",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Auto+Techs/data=!4m7!3m6!1s0x865b32912302e6e5:0x79243e71f671ea8!8m2!3d30.4029099!4d-97.7468075!16s%2Fg%2F1tdgvtl7!19sChIJ5eYCI5EyW4YRqB5nH-dDkgc?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.austinautotechs.com/"
+  },
+  {
+    "storeName": "Auto diagnostics",
+    "category": "5,0(1)",
+    "address": "5,0(1)",
+    "phone": "+1 737-218-8491",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/Auto+diagnostics/data=!4m7!3m6!1s0x865caf2db48fc637:0xa44d3fd46313933e!8m2!3d29.8686434!4d-97.9304725!16s%2Fg%2F11kphn2w0j!19sChIJN8aPtC2vXIYRPpMTY9Q_TaQ?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Lamb's Tire & Automotive",
+    "category": "4,7(1 612)",
+    "address": "4,7(1 612)",
+    "phone": "+1 512-829-3399",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Lamb%27s+Tire+%26+Automotive/data=!4m7!3m6!1s0x8644cb1a95be6d67:0xd2855e1c0433796c!8m2!3d30.3541883!4d-97.7539723!16s%2Fg%2F1tggtxtm!19sChIJZ22-lRrLRIYRbHkzBBxehdI?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.lambstire.com/locations/tx/austin/auto-repair-3564-far-west?utm_source=local_listing&utm_medium=organic&utm_campaign=store_4004"
+  },
+  {
+    "storeName": "Austin Auto Repair",
+    "category": "4,7(73)",
+    "address": "4,7(73)",
+    "phone": "+1 512-865-6217",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Austin+Auto+Repair/data=!4m7!3m6!1s0x865b48f1f3528b69:0x1b56f67e0f88919d!8m2!3d30.2315322!4d-97.9315034!16s%2Fg%2F1vj5_mm0!19sChIJaYtS8_FIW4YRnZGID372Vhs?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.autorepairsaustin.net/"
+  },
+  {
+    "storeName": "Hi-Tech Automotive",
+    "category": "4,6(334)",
+    "address": "4,6(334)",
+    "phone": "+1 512-441-1933",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Hi-Tech+Automotive/data=!4m7!3m6!1s0x8644b4fb663958db:0xbf6f738cd0e16fe0!8m2!3d30.2458331!4d-97.7507573!16s%2Fg%2F1tdc5m5k!19sChIJ21g5Zvu0RIYR4G_h0Ixzb78?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.hitechaustin.com/"
+  },
+  {
+    "storeName": "Austin's Finest Alignments & Brakes",
+    "category": "4,6(130)",
+    "address": "4,6(130)",
+    "phone": "+1 512-472-5446",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Austin%27s+Finest+Alignments+%26+Brakes/data=!4m7!3m6!1s0x8644b5e509bd0d01:0x7334dc71ab9c5eb4!8m2!3d30.286702!4d-97.707298!16s%2Fg%2F1vn_zbq2!19sChIJAQ29CeW1RIYRtF6cq3HcNHM?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://austinsfinestalignmentsandbrakes.com/"
+  },
+  {
+    "storeName": "Austin Body Works",
+    "category": "5,0(170)",
+    "address": "5,0(170)",
+    "phone": "+1 512-472-3522",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/Austin+Body+Works/data=!4m7!3m6!1s0x8644b5b066de2273:0xd87ff64345e09ded!8m2!3d30.2640038!4d-97.7284667!16s%2Fg%2F1wc48c2j!19sChIJcyLeZrC1RIYR7Z3gRUP2f9g?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.austinbodyworks.com/"
+  },
+  {
+    "storeName": "Gene Johnson Automotive Services",
+    "category": "4,1(142)",
+    "address": "4,1(142)",
+    "phone": "+1 512-478-2417",
+    "stars": 4.1,
+    "googleUrl": "https://www.google.com/maps/place/Gene+Johnson+Automotive+Services/data=!4m7!3m6!1s0x8644b5ecf27f721d:0xaa127ef3dbfb25c0!8m2!3d30.2847484!4d-97.7177968!16s%2Fg%2F1wrtd7fr!19sChIJHXJ_8uy1RIYRwCX72_N-Eqo?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://genejohnsonautomotive.com/"
+  },
+  {
+    "storeName": "APR Engines & Automotive",
+    "category": "4,8(117)",
+    "address": "4,8(117)",
+    "phone": "+1 512-550-9850",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/APR+Engines+%26+Automotive/data=!4m7!3m6!1s0x8644b61d1fe04f87:0xe9974958f526179!8m2!3d30.2993034!4d-97.6859506!16s%2Fg%2F11c1nd3_yj!19sChIJh0_gHx22RIYReWFSj5V0mQ4?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.autorepairshopaustin.com/"
+  },
+  {
+    "storeName": "Vick's Expertune Automotive",
+    "category": "4,6(149)",
+    "address": "4,6(149)",
+    "phone": "+1 512-990-5566",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Vick%27s+Expertune+Automotive/data=!4m7!3m6!1s0x8644ce8d878e7b8b:0xe9e489443c7c95bc!8m2!3d30.4291307!4d-97.6798676!16s%2Fg%2F1tdjrjnz!19sChIJi3uOh43ORIYRvJV8PESJ5Ok?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://vicks-expertune.com/"
+  },
+  {
+    "storeName": "Universal Motors",
+    "category": "4,3(35)",
+    "address": "4,3(35)",
+    "phone": "+1 512-459-3939",
+    "stars": 4.3,
+    "googleUrl": "https://www.google.com/maps/place/Universal+Motors/data=!4m7!3m6!1s0x8644c9ec82bf790d:0xc8fbbc01121f06ab!8m2!3d30.3230693!4d-97.6820637!16s%2Fg%2F1wf227gv!19sChIJDXm_guzJRIYRqwYfEgG8-8g?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://universal-motors.jany.io/"
+  },
+  {
+    "storeName": "Cornerstone Mobile Auto Repair",
+    "category": "4,5(171)",
+    "address": "4,5(171)",
+    "phone": "+1 512-584-4314",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/Cornerstone+Mobile+Auto+Repair/data=!4m7!3m6!1s0x8644b5ef80e90fc1:0xc6e748aa330c6a57!8m2!3d30.296114!4d-97.73297!16s%2Fg%2F11h8b3q9hm!19sChIJwQ_pgO-1RIYRV2oMM6pI58Y?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://mobileautorepair-austin.com/"
+  },
+  {
+    "storeName": "Terry's Burnet Road Inspection",
+    "category": "4,8(236)",
+    "address": "4,8(236)",
+    "phone": "+1 512-451-4677",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Terry%27s+Burnet+Road+Inspection/data=!4m7!3m6!1s0x8644ca5e54e0c005:0xae2744ba25fc6208!8m2!3d30.3246046!4d-97.7389078!16s%2Fg%2F1vbl7zs3!19sChIJBcDgVF7KRIYRCGL8JbpEJ64?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Austin Texas Mechanic",
+    "category": "4,2(184)",
+    "address": "4,2(184)",
+    "phone": "+1 512-628-8300",
+    "stars": 4.2,
+    "googleUrl": "https://www.google.com/maps/place/Austin+Texas+Mechanic/data=!4m7!3m6!1s0x8644ca683b07139d:0x95547156a812a31!8m2!3d30.321644!4d-97.728735!16s%2Fg%2F11g_p_3zm!19sChIJnRMHO2jKRIYRMSqBahVHVQk?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.austintxmechanic.com/"
+  },
+  {
+    "storeName": "Arbor Autoworks",
+    "category": "4,7(271)",
+    "address": "4,7(271)",
+    "phone": "+1 512-346-0152",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Arbor+Autoworks/data=!4m7!3m6!1s0x8644ca58c029203d:0xecdf46a87cde43d1!8m2!3d30.3290081!4d-97.7402856!16s%2Fg%2F1tf87gx9!19sChIJPSApwFjKRIYR0UPefKhG3-w?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://arborautoworks.com/"
+  },
+  {
+    "storeName": "Capital V Connection",
+    "category": "4,8(68)",
+    "address": "4,8(68)",
+    "phone": "+1 512-441-1334",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Capital+V+Connection/data=!4m7!3m6!1s0x8644b4bd9d294a33:0x1434dd763153980d!8m2!3d30.2686005!4d-97.6969281!16s%2Fg%2F1tl0xqz7!19sChIJM0opnb20RIYRDZhTMXbdNBQ?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.capitalvconnection.com/"
+  },
+  {
+    "storeName": "Tony Gonzalez Body Shop",
+    "category": "4,9(31)",
+    "address": "4,9(31)",
+    "phone": "+1 512-799-1085",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Tony+Gonzalez+Body+Shop/data=!4m7!3m6!1s0x8644b4ead36a58a9:0xdc2168fdb7387e17!8m2!3d30.2289303!4d-97.7611152!16s%2Fg%2F11b8v719f3!19sChIJqVhq0-q0RIYRF344t_1oIdw?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Mobile Mechanic Austin",
+    "category": "3,9(120)",
+    "address": "3,9(120)",
+    "phone": "+1 512-643-2407",
+    "stars": 3.9,
+    "googleUrl": "https://www.google.com/maps/place/Mobile+Mechanic+Austin/data=!4m7!3m6!1s0x8644b4fcf869b38b:0xbbec51d0b96bf66c!8m2!3d30.2494256!4d-97.7501159!16s%2Fg%2F1td0gx8h!19sChIJi7Np-Py0RIYRbPZrudBR7Ls?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Capital City Collision",
+    "category": "4,7(155)",
+    "address": "4,7(155)",
+    "phone": "+1 512-385-4567",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Capital+City+Collision/data=!4m7!3m6!1s0x8644b4d2d31105ed:0xd399363da3bf3b98!8m2!3d30.2291577!4d-97.7598379!16s%2Fg%2F1tgx6_c6!19sChIJ7QUR09K0RIYRmDu_oz02mdM?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.capitalcitycollision.com/"
+  },
+  {
+    "storeName": "Lopez Auto Repair",
+    "category": "4,6(147)",
+    "address": "4,6(147)",
+    "phone": "+1 512-441-8939",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Lopez+Auto+Repair/data=!4m7!3m6!1s0x865b4b34dcdb7a97:0x661937eba1cafd01!8m2!3d30.2307601!4d-97.7865565!16s%2Fg%2F1tksj6gh!19sChIJl3rb3DRLW4YRAf3Koes3GWY?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://lopezautorepair.com/"
+  },
+  {
+    "storeName": "Silicon Hills Mobile Mechanics LLC",
+    "category": "4,6(102)",
+    "address": "4,6(102)",
+    "phone": "+1 512-200-3544",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Silicon+Hills+Mobile+Mechanics+LLC/data=!4m7!3m6!1s0x865b33cb460dcc8f:0x133d5076679f9b00!8m2!3d30.3871761!4d-97.7595579!16s%2Fg%2F11q9rlvjr_!19sChIJj8wNRsszW4YRAJufZ3ZQPRM?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://siliconhillsmechan.wixsite.com/austinmobilemechanic"
+  },
+  {
+    "storeName": "Auto Craft LLC",
+    "category": "5,0(129)",
+    "address": "5,0(129)",
+    "phone": "+1 512-300-7755",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/Auto+Craft+LLC/data=!4m7!3m6!1s0x8644b567fb717a35:0x9c27d757e780af63!8m2!3d30.2382162!4d-97.7531747!16s%2Fg%2F11v_9vv9r_!19sChIJNXpx-2e1RIYRY6-A51fXJ5w?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.autocraftatx.com/"
+  },
+  {
+    "storeName": "Austin's Automotive Specialists",
+    "category": "4,5(625)",
+    "address": "4,5(625)",
+    "phone": "+1 512-339-4199",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/Austin%27s+Automotive+Specialists/data=!4m7!3m6!1s0x8644cbc619b62031:0xf1c4635134640549!8m2!3d30.3583122!4d-97.7155862!16s%2Fg%2F1tcwgcj5!19sChIJMSC2GcbLRIYRSQVkNFFjxPE?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.greatwater360autocare.com/shops/austins-automotive-specialists-north-austin-8405"
+  },
+  {
+    "storeName": "Tech One Automotive",
+    "category": "4,7(293)",
+    "address": "4,7(293)",
+    "phone": "+1 737-260-7824",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Tech+One+Automotive/data=!4m7!3m6!1s0x8644cbbd9c5bda65:0x887a9e98775e7e03!8m2!3d30.3633728!4d-97.7300226!16s%2Fg%2F1v2gf4d8!19sChIJZdpbnL3LRIYRA35ed5ieeog?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.techoneauto.com/"
+  },
+  {
+    "storeName": "ATX Auto Repair & Paint Workshop",
+    "category": "4,7(50)",
+    "address": "4,7(50)",
+    "phone": "+1 512-730-1299",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/ATX+Auto+Repair+%26+Paint+Workshop/data=!4m7!3m6!1s0x8644b706978c6ca7:0x44ec6eba0a7ef575!8m2!3d30.2762551!4d-97.6995309!16s%2Fg%2F11s5xws6fz!19sChIJp2yMlwa3RIYRdfV-Crpu7EQ?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://autorepairandpaint.com/"
+  },
+  {
+    "storeName": "Austin's Mobile Mechanic",
+    "category": "4,8(48)",
+    "address": "4,8(48)",
+    "phone": "+1 512-264-4807",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Austin%27s+Mobile+Mechanic/data=!4m7!3m6!1s0x8644b59c132f88d3:0x180628360420cd60!8m2!3d30.296114!4d-97.73297!16s%2Fg%2F11kb57snxx!19sChIJ04gvE5y1RIYRYM0gBDYoBhg?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Ahch's Auto Repair",
+    "category": "5,0(17)",
+    "address": "5,0(17)",
+    "phone": "+1 512-222-7446",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/Ahch%27s+Auto+Repair/data=!4m7!3m6!1s0x8644c7b5311c48b9:0x4bdfeedef65b6ec0!8m2!3d30.4140535!4d-97.6973545!16s%2Fg%2F11xl4f6t_q!19sChIJuUgcMbXHRIYRwG5b9t7u30s?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://ahchsautorepair.com/"
+  },
+  {
+    "storeName": "Acme Autoworks- Austin's Mobile Mechanics",
+    "category": "5,0(46)",
+    "address": "5,0(46)",
+    "phone": "+1 512-910-5935",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/Acme+Autoworks-+Austin%27s+Mobile+Mechanics/data=!4m7!3m6!1s0x865b4b8e4de61965:0x9248bce39f14ea12!8m2!3d30.255842!4d-97.7993023!16s%2Fg%2F11xd2h6wl6!19sChIJZRnmTY5LW4YREuoUn-O8SJI?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://acmeautoworks.com/mobile/"
+  },
+  {
+    "storeName": "Leonard's Automotive Service Center",
+    "category": "4,6(523)",
+    "address": "4,6(523)",
+    "phone": "+1 803-868-9485",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Leonard%27s+Automotive+Service+Center/data=!4m7!3m6!1s0x8644b4ba43ad60f3:0x1a4854070a68a687!8m2!3d30.22067!4d-97.7727569!16s%2Fg%2F1vn9pg_x!19sChIJ82CtQ7q0RIYRh6ZoCgdUSBo?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://ineedcarrepair.com/"
+  },
+  {
+    "storeName": "Onsite Austin Mobile Mechanic",
+    "category": "4,9(14)",
+    "address": "4,9(14)",
+    "phone": "+1 737-257-6339",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Onsite+Austin+Mobile+Mechanic/data=!4m7!3m6!1s0x8644b50016bcc2e1:0x58277b3082d86161!8m2!3d30.2783917!4d-97.756718!16s%2Fg%2F11y4vv48mm!19sChIJ4cK8FgC1RIYRYWHYgjB7J1g?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://onsiteaustinmobilemechanic.com/"
+  },
+  {
+    "storeName": "Westlake Auto Care",
+    "category": "4,6(38)",
+    "address": "4,6(38)",
+    "phone": "+1 512-327-0262",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Westlake+Auto+Care/data=!4m7!3m6!1s0x865b4aa651a0c6ed:0x441c174c2bbf37ff!8m2!3d30.2923302!4d-97.79794!16s%2Fg%2F1tffzx_3!19sChIJ7cagUaZKW4YR_ze_K0wXHEQ?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://westlakeautocare.com/"
+  },
+  {
+    "storeName": "Mercedes-Benz of Austin",
+    "category": "4,7",
+    "address": "4,7",
+    "phone": "(512) 220-0940",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Mercedes-Benz+of+Austin/data=!4m7!3m6!1s0x8644ca39bc4d6f1f:0x4f0462faac27befb!8m2!3d30.332817!4d-97.715926!16s%2Fg%2F1hc5cw1y8!19sChIJH29NvDnKRIYR-74nrPpiBE8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Arbor Autoworks",
+    "category": "4,7",
+    "address": "4,7",
+    "phone": "(512) 346-0152",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Arbor+Autoworks/data=!4m7!3m6!1s0x8644ca58c029203d:0xecdf46a87cde43d1!8m2!3d30.329008!4d-97.740286!16s%2Fg%2F1tf87gx9!19sChIJPSApwFjKRIYR0UPefKhG3-w?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "MD Auto Repair",
+    "category": "4,8(35)",
+    "address": "4,8(35)",
+    "phone": "+1 512-822-1559",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/MD+Auto+Repair/data=!4m7!3m6!1s0x8644b1ef7319f713:0xf274064cf220848a!8m2!3d30.1612375!4d-97.6846477!16s%2Fg%2F11ng3m51x5!19sChIJE_cZc--xRIYRioQg8kwGdPI?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://mdautorepairtx.com/"
+  },
+  {
+    "storeName": "Don's Automotive Repair",
+    "category": "4,5(147)",
+    "address": "4,5(147)",
+    "phone": "+1 512-447-9032",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/Don%27s+Automotive+Repair/data=!4m7!3m6!1s0x8644b4e3a4c42727:0xdddc42a531172a1f!8m2!3d30.2482892!4d-97.7556949!16s%2Fg%2F1thcsq_9!19sChIJJyfEpOO0RIYRHyoXMaVC3N0?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://donsautomotive.com/"
+  },
+  {
+    "storeName": "Automotive Guardian & Alignment",
+    "category": "4,8(41)",
+    "address": "4,8(41)",
+    "phone": "+1 737-235-5026",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Automotive+Guardian+%26+Alignment/data=!4m7!3m6!1s0x8644b7efbc81cbc1:0xbd6af91ed0e0b349!8m2!3d30.251708!4d-97.6994386!16s%2Fg%2F11j91y1zdg!19sChIJwcuBvO-3RIYRSbPg0B75ar0?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://automotiveguardian.com/"
+  },
+  {
+    "storeName": "Automotive Services of Austin",
+    "category": "3,9(181)",
+    "address": "3,9(181)",
+    "phone": "+1 512-477-7575",
+    "stars": 3.9,
+    "googleUrl": "https://www.google.com/maps/place/Automotive+Services+of+Austin/data=!4m7!3m6!1s0x8644b5e13fc3cc8b:0x62118ebcb3f88009!8m2!3d30.2824746!4d-97.7023616!16s%2Fg%2F1thzv5kp!19sChIJi8zDP-G1RIYRCYD4s7yOEWI?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://autoservicesofaustin.com/?utm_source=omg-gbp&utm_medium=webclick"
+  },
+  {
+    "storeName": "austin auto doctor",
+    "category": "4,5(30)",
+    "address": "4,5(30)",
+    "phone": "+1 512-502-4698",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/austin+auto+doctor/data=!4m7!3m6!1s0x8644c909b292b6e9:0xff233b85d7a1c5dc!8m2!3d30.3510582!4d-97.6733147!16s%2Fg%2F11qn7nsq_l!19sChIJ6baSsgnJRIYR3MWh14U7I_8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://austinautodoctors.com/"
+  },
+  {
+    "storeName": "Global Auto Service",
+    "category": "4,3(258)",
+    "address": "4,3(258)",
+    "phone": "+1 512-443-9090",
+    "stars": 4.3,
+    "googleUrl": "https://www.google.com/maps/place/Global+Auto+Service/data=!4m7!3m6!1s0x8644b4c20d7023ff:0x759126dc13ceb120!8m2!3d30.235807!4d-97.764033!16s%2Fg%2F11bvcvw4tx!19sChIJ_yNwDcK0RIYRILHOE9wmkXU?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Lamb's Tire & Automotive",
+    "category": "4,6(987)",
+    "address": "4,6(987)",
+    "phone": "+1 512-412-3671",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Lamb%27s+Tire+%26+Automotive/data=!4m7!3m6!1s0x865b4b2d25d604bf:0xf892eb346a387b24!8m2!3d30.2414783!4d-97.785958!16s%2Fg%2F11btx14t9m!19sChIJvwTWJS1LW4YRJHs4ajTrkvg?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.lambstire.com/locations/tx/austin/auto-repair-3300-south-lamar?utm_source=local_listing&utm_medium=organic&utm_campaign=store_4007"
+  },
+  {
+    "storeName": "Newberry Automotive Services",
+    "category": "4,1(168)",
+    "address": "4,1(168)",
+    "phone": "+1 512-330-0133",
+    "stars": 4.1,
+    "googleUrl": "https://www.google.com/maps/place/Newberry+Automotive+Services/data=!4m7!3m6!1s0x865b4acb26faf0e9:0xe737af5d3df62012!8m2!3d30.2707021!4d-97.7860094!16s%2Fg%2F1tc_rfh7!19sChIJ6fD6JstKW4YREiD2PV2vN-c?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.newberryautomotive.com/"
+  },
+  {
+    "storeName": "Austin's Transmission And Clutch Specialists",
+    "category": "4,8(285)",
+    "address": "4,8(285)",
+    "phone": "+1 512-440-1184",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Austin%27s+Transmission+And+Clutch+Specialists/data=!4m7!3m6!1s0x8644b499847b8f31:0xc3e86cbd9f630ea2!8m2!3d30.2151234!4d-97.758255!16s%2Fg%2F1thqh48c!19sChIJMY97hJm0RIYRog5jn71s6MM?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://austintrans.com/"
+  },
+  {
+    "storeName": "Olmeda's Tire & Auto",
+    "category": "4,6(176)",
+    "address": "4,6(176)",
+    "phone": "+1 512-251-0451",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Olmeda%27s+Tire+%26+Auto/data=!4m7!3m6!1s0x8644ca36649b6ab9:0x1de93986b5b47a7c!8m2!3d30.3564152!4d-97.7008357!16s%2Fg%2F1tp08hqn!19sChIJuWqbZDbKRIYRfHq0tYY56R0?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "ATX 512 Mobile Mechanic Global",
+    "category": "4,5(242)",
+    "address": "4,5(242)",
+    "phone": "+1 512-413-2387",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/ATX+512+Mobile+Mechanic+Global/data=!4m7!3m6!1s0x8644b5444ab423f9:0xedfc5acdc69c2f55!8m2!3d30.2728475!4d-97.7244246!16s%2Fg%2F11ts396qyy!19sChIJ-SO0SkS1RIYRVS-cxs1a_O0?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://atx512mobilemechanic.com/"
+  },
+  {
+    "storeName": "Tex Tune Automotive",
+    "category": "5,0(60)",
+    "address": "5,0(60)",
+    "phone": "+1 512-861-6574",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/Tex+Tune+Automotive/data=!4m7!3m6!1s0x8644c9c8ccd30a17:0xfb695a340dab9e66!8m2!3d30.3223541!4d-97.6605718!16s%2Fg%2F11pv5hhszt!19sChIJFwrTzMjJRIYRZp6rDTRaafs?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Gerber Collision & Glass",
+    "category": "4,4(91)",
+    "address": "4,4(91)",
+    "phone": "+1 512-476-5536",
+    "stars": 4.4,
+    "googleUrl": "https://www.google.com/maps/place/Gerber+Collision+%26+Glass/data=!4m7!3m6!1s0x8644b5729abeb2d1:0xe38bb0666996b138!8m2!3d30.277197!4d-97.751685!16s%2Fg%2F1tfm710n!19sChIJ0bK-mnK1RIYROLGWaWawi-M?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.gerbercollision.com/locations/austin-12th-st-tx?utm_source=SEO_Local&utm_medium=SEO_Local_Snack_Pack&utm_campaign=TX&utm_content=Austin-12th"
+  },
+  {
+    "storeName": "Groovy Automotive",
+    "category": "4,1(292)",
+    "address": "4,1(292)",
+    "phone": "+1 512-450-0951",
+    "stars": 4.1,
+    "googleUrl": "https://www.google.com/maps/place/Groovy+Automotive/data=!4m7!3m6!1s0x8644b58a8f72c9ab:0x1f4b7be52bf22e75!8m2!3d30.2991605!4d-97.7221519!16s%2Fg%2F1tdywrpq!19sChIJq8lyj4q1RIYRdS7yK-V7Sx8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://groovyautomotive.com/tires-auto-repair-austin-tx"
+  },
+  {
+    "storeName": "G.A. Automotive",
+    "category": "4,7(128)",
+    "address": "4,7(128)",
+    "phone": "+1 512-444-7005",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/G.A.+Automotive/data=!4m7!3m6!1s0x8644b499842c74ed:0xc2aae620deb5eb32!8m2!3d30.215171!4d-97.765737!16s%2Fg%2F1tf1c402!19sChIJ7XQshJm0RIYRMuu13iDmqsI?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.gaautomotive.net/"
+  },
+  {
+    "storeName": "Newman's Automotive",
+    "category": "4,6(1 359)",
+    "address": "4,6(1 359)",
+    "phone": "+1 512-447-7801",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Newman%27s+Automotive/data=!4m7!3m6!1s0x8644b495d71c5b51:0x78d8391d64c10ad9!8m2!3d30.2233016!4d-97.7612491!16s%2Fg%2F1tj73_67!19sChIJUVsc15W0RIYR2QrBZB052Hg?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.newmansauto.com/"
+  },
+  {
+    "storeName": "Mobile Mechanic Austin | Mobile Auto Repair Pros",
+    "category": "Atelier de réparation automobile",
+    "address": "· 100 Congress Ave. Ste. 2000",
+    "phone": "+1 512-710-2579",
+    "stars": null,
+    "googleUrl": "https://www.google.com/maps/place/Mobile+Mechanic+Austin+%7C+Mobile+Auto+Repair+Pros/data=!4m7!3m6!1s0x4f4e749388b285fd:0x17ec9ff4662015bd!8m2!3d30.2635186!4d-97.74358!16s%2Fg%2F11kbwjflmf!19sChIJ_YWyiJN0Tk8RvRUgZvSf7Bc?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://mobileautorepairpros.com/tx/mobile-mechanic-austin"
+  },
+  {
+    "storeName": "Midas",
+    "category": "4,5(2 073)",
+    "address": "4,5(2 073)",
+    "phone": "+1 512-893-6265",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/Midas/data=!4m7!3m6!1s0x8644ca7bf88d40a1:0xbf697bb50435469c!8m2!3d30.3054549!4d-97.7360475!16s%2Fg%2F1tcvc8mb!19sChIJoUCN-HvKRIYRnEY1BLV7ab8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.midas.com/store/tx/austin/4001-guadalupe-street-78751?shopnum=5533&utm_source=google&utm_medium=maps&utm_campaign=google+maps&y_source=1_MTE5MDg0NDgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "storeName": "Jimmy's Top Tech Auto",
+    "category": "4,5(166)",
+    "address": "4,5(166)",
+    "phone": "+1 512-768-2965",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/Jimmy%27s+Top+Tech+Auto/data=!4m7!3m6!1s0x8644b4e687cc1d71:0xf7a0307d744c7a95!8m2!3d30.2435398!4d-97.7585501!16s%2Fg%2F1tjyp2yz!19sChIJcR3Mh-a0RIYRlXpMdH0woPc?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.austinautorepairshop.com/"
+  },
+  {
+    "storeName": "Tech One Automotive",
+    "category": "5,0(127)",
+    "address": "5,0(127)",
+    "phone": "+1 512-487-8877",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/Tech+One+Automotive/data=!4m7!3m6!1s0x865b2d10c37537b1:0x8f02d3a78d79ee64!8m2!3d30.4958358!4d-97.8247313!16s%2Fg%2F11ww99tnn_!19sChIJsTd1wxAtW4YRZO55jafTAo8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://techoneauto.com/?utm_campaign=gmb"
+  },
+  {
+    "storeName": "Exclusively Classics",
+    "category": "4,8(12)",
+    "address": "4,8(12)",
+    "phone": "(512) 828-6417",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Exclusively+Classics/data=!4m7!3m6!1s0x865b2c5a608c78af:0xa1141b6bd82d07d5!8m2!3d30.504742!4d-97.816866!16s%2Fg%2F1tf43cld!19sChIJr3iMYFosW4YR1Qct2GsbFKE?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Trident Motorsports",
+    "category": "4,9(439)",
+    "address": "4,9(439)",
+    "phone": "(512) 918-2345",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Trident+Motorsports/data=!4m7!3m6!1s0x8644cd29012fd68f:0xff5445e72687c8b1!8m2!3d30.437362!4d-97.77729!16s%2Fg%2F11gbl443qb!19sChIJj9YvASnNRIYRsciHJudFVP8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Sam's Auto Care",
+    "category": "4,7(161)",
+    "address": "4,7(161)",
+    "phone": "+1 512-444-4777",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/Sam%27s+Auto+Care/data=!4m7!3m6!1s0x8644b4df89c92661:0x5247d74e229b1b3!8m2!3d30.2515475!4d-97.7651576!16s%2Fg%2F1tfwkrf9!19sChIJYSbJid-0RIYRs7Ep4nR9JAU?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.samautocare.com/"
+  },
+  {
+    "storeName": "Superior Automotive",
+    "category": "4,9(101)",
+    "address": "4,9(101)",
+    "phone": "+1 512-445-9644",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Superior+Automotive/data=!4m7!3m6!1s0x8644b4b99ce5369b:0x5260f133b9cbb688!8m2!3d30.2234113!4d-97.7717682!16s%2Fg%2F1tlkcrzm!19sChIJmzblnLm0RIYRiLbLuTPxYFI?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.superiorautomotiveaustin.com/"
+  },
+  {
+    "storeName": "Tarrytown Texaco",
+    "category": "4,3(112)",
+    "address": "4,3(112)",
+    "phone": "+1 512-472-9024",
+    "stars": 4.3,
+    "googleUrl": "https://www.google.com/maps/place/Tarrytown+Texaco/data=!4m7!3m6!1s0x8644b55f59906427:0x5124bdd0a9f07ffd!8m2!3d30.2972019!4d-97.7683514!16s%2Fg%2F1v8y4dw2!19sChIJJ2SQWV-1RIYR_X_wqdC9JFE?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.texaco.com/en_us/home/find-a-station.html?/station/2400-EXPOSITION-AUSTIN-TX-78703-id308274"
+  },
+  {
+    "storeName": "Firestone Complete Auto Care",
+    "category": "3,7(358)",
+    "address": "3,7(358)",
+    "phone": "+1 512-937-1387",
+    "stars": 3.7,
+    "googleUrl": "https://www.google.com/maps/place/Firestone+Complete+Auto+Care/data=!4m7!3m6!1s0x8644b506b2c2c499:0x7a7485091d4e7aff!8m2!3d30.2583851!4d-97.7459354!16s%2Fg%2F1thy05r0!19sChIJmcTCsga1RIYR_3pOHQmFdHo?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.firestonecompleteautocare.com/texas/austin/311-s-congress-ave/?utm_source=google&utm_medium=organic&utm_campaign=localmaps&cmp=oloc_google_localmaps_maps"
+  },
+  {
+    "storeName": "Amazing Auto Repair",
+    "category": "4,6(503)",
+    "address": "4,6(503)",
+    "phone": "+1 512-383-8000",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Amazing+Auto+Repair/data=!4m7!3m6!1s0x8644ceed51bd9137:0x9dfcd13b6242b90d!8m2!3d30.42824!4d-97.6760366!16s%2Fg%2F1yg4d0s_n!19sChIJN5G9Ue3ORIYRDblCYjvR_J0?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.amazingautoandtransmissionrepair.com/"
+  },
+  {
+    "storeName": "Mobile Mechanic - MD Automotive",
+    "category": "4,9(118)",
+    "address": "4,9(118)",
+    "phone": "+1 469-222-0205",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Mobile+Mechanic+-+MD+Automotive/data=!4m7!3m6!1s0x8644b5b8604abe0d:0xd4ba4af9de1a8bab!8m2!3d30.2408715!4d-97.7388869!16s%2Fg%2F11gfp94tl8!19sChIJDb5KYLi1RIYRq4sa3vlKutQ?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://app.shopmonkey.cloud/public/quote-request/64c41da7f1f63b0023d6a9c0?noExternalScripts=1"
+  },
+  {
+    "storeName": "German Auto Center",
+    "category": "4,7(407)",
+    "address": "4,7(407)",
+    "phone": "+1 512-452-6437",
+    "stars": 4.7,
+    "googleUrl": "https://www.google.com/maps/place/German+Auto+Center/data=!4m7!3m6!1s0x8644cbced462fcbb:0x8644e838677bb5de!8m2!3d30.35463!4d-97.71434!16s%2Fg%2F1tdfz364!19sChIJu_xi1M7LRIYR3rV7ZzjoRIY?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.germanautocenter.com/"
+  },
+  {
+    "storeName": "AC’s Nuvizion Auto",
+    "category": "4,5(8)",
+    "address": "4,5(8)",
+    "phone": "+1 512-413-2387",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/AC%E2%80%99s+Nuvizion+Auto/data=!4m7!3m6!1s0x8644c9c3cd4dc8ab:0x3efaeb71965e73e1!8m2!3d30.2705029!4d-97.7197545!16s%2Fg%2F11fsn5qn_s!19sChIJq8hNzcPJRIYR4XNelnHr-j4?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.facebook.com/atxmobilemechanic?mibextid=LQQJ4d"
+  },
+  {
+    "storeName": "Austin's Automotive Specialists",
+    "category": "4,6(1 402)",
+    "address": "4,6(1 402)",
+    "phone": "+1 512-834-0604",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/Austin%27s+Automotive+Specialists/data=!4m7!3m6!1s0x8644cea36aa4cd95:0x20cb2fced95e0b17!8m2!3d30.4118918!4d-97.6890258!16s%2Fg%2F1thl5twr!19sChIJlc2kaqPORIYRFwte2c4vyyA?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.greatwater360autocare.com/shops/austins-automotive-specialists-north-austin-1607"
+  },
+  {
+    "storeName": "Adonias Auto Repar",
+    "category": "5,0(8)",
+    "address": "5,0(8)",
+    "phone": "+1 512-770-7124",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/Adonias+Auto+Repar/data=!4m7!3m6!1s0x8644c7d2ab2dcefd:0x1f6c12f349a1d264!8m2!3d30.2254842!4d-97.6315334!16s%2Fg%2F11qzlkd93n!19sChIJ_c4tq9LHRIYRZNKhSfMSbB8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Genuine Automotive & Diesel",
+    "category": "4,9(451)",
+    "address": "4,9(451)",
+    "phone": "+1 512-967-0577",
+    "stars": 4.9,
+    "googleUrl": "https://www.google.com/maps/place/Genuine+Automotive+%26+Diesel/data=!4m7!3m6!1s0x8644cf5ed0157d3d:0xf4ab9451b82bfb8e!8m2!3d30.4699503!4d-97.6744524!16s%2Fg%2F11g1ks2xb0!19sChIJPX0V0F7PRIYRjvsruFGUq_Q?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://genuineautomotive.net/"
+  },
+  {
+    "storeName": "NT Muffler Auto and Tire",
+    "category": "5,0(27)",
+    "address": "5,0(27)",
+    "phone": "+1 737-296-6750",
+    "stars": 5,
+    "googleUrl": "https://www.google.com/maps/place/NT+Muffler+Auto+and+Tire/data=!4m7!3m6!1s0x8644b550d3a3b233:0x8d69b83da82fd8fb!8m2!3d30.25462!4d-97.707047!16s%2Fg%2F11ykh4n5h1!19sChIJM7Kj01C1RIYR-9gvqD24aY0?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://ntmufflerautoandti.wixsite.com/ntmufflerautoandtire"
+  },
+  {
+    "storeName": "Matrix Automotriz",
+    "category": "4,8(49)",
+    "address": "4,8(49)",
+    "phone": "+1 512-385-7004",
+    "stars": 4.8,
+    "googleUrl": "https://www.google.com/maps/place/Matrix+Automotriz/data=!4m7!3m6!1s0x8644b42cd2e2d717:0x1535889883033074!8m2!3d30.2550031!4d-97.7058835!16s%2Fg%2F1tm1qw0b!19sChIJF9fi0iy0RIYRdDADg5iINRU?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": null
+  },
+  {
+    "storeName": "Accent Auto",
+    "category": "4,5(247)",
+    "address": "4,5(247)",
+    "phone": "+1 512-444-7777",
+    "stars": 4.5,
+    "googleUrl": "https://www.google.com/maps/place/Accent+Auto/data=!4m7!3m6!1s0x8644b4d71cc24f5d:0xc890fa2c03141b54!8m2!3d30.2136361!4d-97.7301736!16s%2Fg%2F1v75s94j!19sChIJXU_CHNe0RIYRVBsUAyz6kMg?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "http://www.accentauto.com/"
+  },
+  {
+    "storeName": "George Cox Automotive",
+    "category": "4,6(75)",
+    "address": "4,6(75)",
+    "phone": "+1 512-385-3230",
+    "stars": 4.6,
+    "googleUrl": "https://www.google.com/maps/place/George+Cox+Automotive/data=!4m7!3m6!1s0x8644b6818dcf5bad:0xef9df82caf77d275!8m2!3d30.25074!4d-97.6967315!16s%2Fg%2F1thq12r1!19sChIJrVvPjYG2RIYRddJ3ryz4ne8?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.coxautomotivetx.com/"
+  },
+  {
+    "storeName": "Firestone Complete Auto Care",
+    "category": "3,9(388)",
+    "address": "3,9(388)",
+    "phone": "+1 512-937-1960",
+    "stars": 3.9,
+    "googleUrl": "https://www.google.com/maps/place/Firestone+Complete+Auto+Care/data=!4m7!3m6!1s0x8644b4b5f2ec437b:0xd41a1baa041da300!8m2!3d30.2270856!4d-97.7808514!16s%2Fg%2F1v44qt8n!19sChIJe0Ps8rW0RIYRAKMdBKobGtQ?authuser=0&hl=fr&rclk=1",
+    "bizWebsite": "https://www.firestonecompleteautocare.com/texas/austin/1323-w-ben-white-blvd/?utm_source=google&utm_medium=organic&utm_campaign=localmaps&cmp=oloc_google_localmaps_maps"
+  }
+]
