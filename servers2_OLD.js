@@ -42,11 +42,13 @@ async function searchGoogleMaps() {
 
     const page = await browser.newPage();
 
-    const query = "Auto repair shops austin";
-
+    const query = "plumber";
+    console.log("going to tha page");
     try {
       await page.goto(
-        `https://www.google.com/maps/search/${query.split(" ").join("+")}`,
+        //`https://www.google.com/maps/search/${query.split(" ").join("+")}`,
+        "https://www.google.com/maps/search/restaurant/@43.7156013,-80.0025652,10z/data=!3m1!4b1?authuser=0&entry=ttu&g_ep=EgoyMDI2MDExOS4wIKXMDSoASAFQAw%3D%3D",
+        //"https://www.google.com/maps/search/plumber/@43.7275909,-79.9807477,9z/data=!3m1!4b1?authuser=0&entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D",
       );
       console.log("openning tha page");
       await page.waitForSelector('div[role="feed"]', { timeout: 15000 });
